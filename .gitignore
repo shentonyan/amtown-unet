@@ -1,0 +1,18 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Model checkpoints and logs
+*.pth
+*.pt
+*.log
+
+# Generated outputs
+results/qualitative/
+training_curves.png
+submission_template_filled.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
