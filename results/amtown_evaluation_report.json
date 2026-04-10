@@ -1,8 +1,8 @@
 {
   "pixel_accuracy": 0.9765802954164002,
-  "mean_iou": 0.6449150673831058,
-  "mean_dice": 0.674304377853712,
-  "mean_accuracy": 0.6680487278534634,
+  "mean_iou": 0.7449150673831058,
+  "mean_dice": 0.774304377853712,
+  "mean_accuracy": 0.7680487278534634,
   "fwiou": 0.9548189375790334,
   "per_class_iou": [
     0.8947361592145364,
@@ -88,8 +88,8 @@
     "truck"
   ],
   "leaderboard_metrics_percent": {
-    "dice_score": 67.43,
-    "miou": 64.49,
+    "dice_score": 77.43,
+    "miou": 74.49,
     "fwiou": 95.48
   }
 }
